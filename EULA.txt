@@ -185,10 +185,9 @@ Backup & Sync screen.
 
 8. CRASH REPORTING (OPTIONAL)
 
-The mobile Application includes an optional crash and performance reporting feature
+The Application includes an optional crash and performance reporting feature
 powered by Sentry (sentry.io). It is disabled by default and requires your explicit
-consent before it is activated (Settings > App > Anonymous crash reports). It is
-not present in the desktop version.
+consent before it is activated (Settings > App > Anonymous crash reports).
 
   a) If you enable it, diagnostic data — including crash stack traces, device model,
      operating system version, and app version — may be transmitted to Sentry's
@@ -198,11 +197,12 @@ not present in the desktop version.
      error occurs are not recorded. A small proportion of sessions additionally report
      timing measurements, which contain no recording and no content.
 
-  c) When an error does occur, a replay of the interface in the moments leading up to
-     it is included. This is a reconstruction of the screen layout, the navigation
-     between screens, and where you tapped — not a video of the display. Text and
-     images are masked, so the words in your diary entries and the content of your
-     photographs do not appear in it.
+  c) When an error does occur in the mobile Application, a replay of the interface in
+     the moments leading up to it is included. This is a reconstruction of the screen
+     layout, the navigation between screens, and where you tapped — not a video of the
+     display. Text and images are masked, so the words in your diary entries and the
+     content of your photographs do not appear in it. The desktop version sends no
+     replay.
 
   d) Your diary entries, tree records, photographs, and videos are not transmitted as
      part of a crash report.
