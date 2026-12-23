@@ -14,7 +14,7 @@ Download the file for your device from the [latest release](../../releases/lates
 
 ## Update
 
-The app tells you when a newer version is available and links to the release page. It never downloads or installs anything itself. Download the new file and install it over the old one; your data is kept. You can switch the check off in Settings.
+The app checks once a day for a newer version; you can switch this off in Settings. On Android, Windows and the AppImage, choose **Update Now** and the app downloads the new version, checks its signature and installs it once you confirm. The `.deb`, and any version before 1.9.0, links to the release page instead: download the new file and install it over the old one. Your data is kept either way.
 
 ## Problems and feedback
 
