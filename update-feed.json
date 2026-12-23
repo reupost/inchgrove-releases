@@ -1,10 +1,12 @@
 {
   "electron": {
-    "version": "1.8.1",
-    "url": "https://github.com/reupost/inchgrove-releases/releases/tag/v1.8.1"
+    "version": "1.9.0",
+    "url": "https://github.com/reupost/inchgrove-releases/releases/tag/v1.9.0",
+    "manifest": "https://github.com/reupost/inchgrove-releases/releases/download/v1.9.0/desktop-update.json"
   },
   "android": {
-    "version": "1.8.1",
-    "url": "https://github.com/reupost/inchgrove-releases/releases/tag/v1.8.1"
+    "version": "1.9.0",
+    "url": "https://github.com/reupost/inchgrove-releases/releases/tag/v1.9.0",
+    "apk": "https://github.com/reupost/inchgrove-releases/releases/download/v1.9.0/Inchgrove-1.9.0.apk"
   }
 }
