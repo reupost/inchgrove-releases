@@ -1,7 +1,7 @@
 END USER LICENSE AGREEMENT
 
 Inchgrove
-Last updated: 23 December 2026
+Last updated: 28 December 2026
 
 PLEASE READ THIS AGREEMENT CAREFULLY BEFORE USING INCHGROVE. BY DOWNLOADING,
 INSTALLING, OR USING THE APPLICATION YOU AGREE TO BE BOUND BY THESE TERMS. IF YOU
@@ -242,9 +242,10 @@ solely for the features described:
   Microphone         — recording the audio track of videos, and voice input for
                        diary and job entries.
   Speech Recognition — transcribing voice input into text.
-  Notifications      — reminders for scheduled jobs and backup prompts. These are
-                       scheduled on your device; the Application has no push
-                       notification server and sends you nothing remotely.
+  Notifications      — reminders for scheduled jobs and backup prompts, and frost
+                       warnings if you turn them on. These are raised by the
+                       Application on your device; it has no push notification
+                       server and sends you nothing remotely.
   Exact Alarms       — on Android, delivering a job reminder at the time you set
                        rather than at a time chosen by the system.
   Calendar           — adding jobs you choose to export to your device calendar.
